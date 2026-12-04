@@ -4,7 +4,7 @@
 package lattice
 
 import (
-	"github.com/luxfi/accel"
+	"lux.network/accel"
 )
 
 // MLDSANTTBatch performs the in-place forward (inverse=false) or inverse

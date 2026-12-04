@@ -18,8 +18,8 @@ The Lux node uses accel for consensus-critical operations:
 package consensus
 
 import (
-    "github.com/luxfi/accel"
-    "github.com/luxfi/node/ids"
+    "lux.network/accel"
+    "lux.network/node/ids"
 )
 
 type AcceleratedEngine struct {
@@ -120,7 +120,7 @@ Register accel operations as EVM precompiles:
 package precompile
 
 import (
-    "github.com/luxfi/accel"
+    "lux.network/accel"
 )
 
 var (

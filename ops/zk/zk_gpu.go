@@ -5,7 +5,7 @@ package zk
 import (
 	"unsafe"
 
-	"github.com/luxfi/accel"
+	"lux.network/accel"
 )
 
 // GPU-accelerated implementations using ZK kernels.

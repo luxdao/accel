@@ -8,11 +8,11 @@
 // PQClean's HQC reference (inside libluxgpu_hqc.a) calls `extern int
 // randombytes(out, n)` for every entropy byte it needs. When this
 // package is consumed in isolation (e.g. by `go test ./ops/code/...`
-// or a downstream service that does NOT also link luxfi/crypto/hqc),
+// or a downstream service that does NOT also link lux.network/crypto/hqc),
 // no other TU provides that symbol; this file does.
 //
 // The build tag `hqc_pqclean` deliberately matches the tag that
-// luxfi/crypto/hqc uses to wire in its OWN `randombytes_shim.c`.
+// lux.network/crypto/hqc uses to wire in its OWN `randombytes_shim.c`.
 // When that tag is set, both crypto/hqc and accel/ops/code are
 // linked into the same binary — only crypto/hqc's shim provides
 // `randombytes`, and that shim dispatches between the TLS seed

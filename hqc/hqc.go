@@ -12,7 +12,7 @@
 // HQC primitive rather than the cryptographic family. The split exists
 // so callers can write
 //
-//	import "github.com/luxfi/accel/hqc"
+//	import "lux.network/accel/hqc"
 //
 // and have hqc.Mode / hqc.KeypairBatch / hqc.EncapsBatch / etc. line up
 // with crypto/hqc.Mode and crypto/hqc.* without a "code" layer of
@@ -22,17 +22,17 @@
 //
 //	luxcpp/gpu/src/hqc_*.cpp      <-- C++ canonical kernels (Metal/CUDA/CPU)
 //	luxcpp/gpu/include/lux/gpu/hqc.h  <-- C ABI
-//	luxfi/accel/ops/code/         <-- Go binding to the C ABI
-//	luxfi/accel/hqc/  (this pkg)  <-- HQC-named re-export
-//	luxfi/gpu/hqc_*.go            <-- direct binding for low-level ops
-//	luxfi/crypto/hqc/             <-- consumer Go package
+//	lux.network/accel/ops/code/         <-- Go binding to the C ABI
+//	lux.network/accel/hqc/  (this pkg)  <-- HQC-named re-export
+//	lux.network/gpu/hqc_*.go            <-- direct binding for low-level ops
+//	lux.network/crypto/hqc/             <-- consumer Go package
 //
 // No primitive lives in more than one place. Re-exports are aliases,
 // not new implementations.
 package hqc
 
 import (
-	"github.com/luxfi/accel/ops/code"
+	"lux.network/accel/ops/code"
 )
 
 // Mode aliases the underlying parameter-set enum.

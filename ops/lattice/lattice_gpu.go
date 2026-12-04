@@ -3,7 +3,7 @@
 package lattice
 
 import (
-	"github.com/luxfi/accel"
+	"lux.network/accel"
 )
 
 // GPU-accelerated lattice cryptography implementations.

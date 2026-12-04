@@ -8,7 +8,7 @@ package zk
 import (
 	"errors"
 
-	"github.com/luxfi/accel"
+	"lux.network/accel"
 )
 
 // Errors

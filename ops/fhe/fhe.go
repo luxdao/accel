@@ -8,7 +8,7 @@ package fhe
 import (
 	"errors"
 
-	"github.com/luxfi/accel"
+	"lux.network/accel"
 )
 
 // Scheme identifies the FHE scheme.

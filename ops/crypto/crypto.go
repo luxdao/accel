@@ -7,7 +7,7 @@ package crypto
 import (
 	"errors"
 
-	"github.com/luxfi/accel"
+	"lux.network/accel"
 )
 
 // SigType identifies the signature algorithm.

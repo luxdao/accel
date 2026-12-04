@@ -52,7 +52,7 @@
 package code
 
 import (
-	"github.com/luxfi/accel"
+	"lux.network/accel"
 )
 
 // hqcKeypairGPU dispatches the keypair batch via the GPU session. For

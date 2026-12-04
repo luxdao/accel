@@ -8,7 +8,7 @@ import (
 	"fmt"
 	"testing"
 
-	"github.com/luxfi/accel"
+	"lux.network/accel"
 )
 
 // TestRed177_SigMLDSA65_NoBroadcastSemantics pins the contract for Red

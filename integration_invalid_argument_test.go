@@ -9,7 +9,7 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/luxfi/accel"
+	"lux.network/accel"
 )
 
 // TestRed_Probe9_M1PropagationThroughCgo locks the M-1 propagation

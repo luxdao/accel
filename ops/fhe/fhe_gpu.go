@@ -5,7 +5,7 @@ package fhe
 import (
 	"unsafe"
 
-	"github.com/luxfi/accel"
+	"lux.network/accel"
 )
 
 // GPU-accelerated FHE implementations.

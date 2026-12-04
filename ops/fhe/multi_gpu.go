@@ -42,7 +42,7 @@ import (
 	"sync"
 	"unsafe"
 
-	"github.com/luxfi/accel"
+	"lux.network/accel"
 )
 
 // MultiGPUContext manages coordination across multiple GPUs for FHE operations.

@@ -28,7 +28,7 @@ package code
 import (
 	"errors"
 
-	"github.com/luxfi/accel"
+	"lux.network/accel"
 )
 
 // ErrNativeHQCUnavailable is returned by every HQC / code-based entry
@@ -40,7 +40,7 @@ import (
 var ErrNativeHQCUnavailable = errors.New("code: native HQC not linked (build with -tags=lux_hqc_native)")
 
 // Mode selects the HQC parameter set. Identical bit pattern to the
-// C++ enum LuxHQCMode in luxfi/mlx/include/lux/gpu/hqc.h.
+// C++ enum LuxHQCMode in lux.network/mlx/include/lux/gpu/hqc.h.
 type Mode int
 
 const (

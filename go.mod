@@ -1,4 +1,4 @@
-module github.com/luxfi/accel
+module lux.network/accel
 
 go 1.27.1
 

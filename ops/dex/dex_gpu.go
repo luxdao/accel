@@ -6,7 +6,7 @@ import (
 	"encoding/binary"
 	"unsafe"
 
-	"github.com/luxfi/accel"
+	"lux.network/accel"
 )
 
 // GPU-accelerated DEX implementations.

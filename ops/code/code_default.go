@@ -16,7 +16,7 @@
 package code
 
 import (
-	"github.com/luxfi/accel"
+	"lux.network/accel"
 )
 
 // hqcKeypairGPU is a no-op stub when accel/cgo is not enabled.

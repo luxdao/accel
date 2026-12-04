@@ -5,7 +5,7 @@ package crypto
 import (
 	"errors"
 
-	"github.com/luxfi/accel"
+	"lux.network/accel"
 )
 
 // GPU-accelerated cryptographic implementations.

@@ -3,7 +3,7 @@
 package fhe
 
 import (
-	"github.com/luxfi/accel"
+	"lux.network/accel"
 )
 
 // When accel build tag is not set, GPU functions fall back to CPU implementations.

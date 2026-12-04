@@ -28,7 +28,7 @@ import (
 // KernelFailed / NoBackends, the dispatch falls back to CPU.
 //
 // For ML-DSA, ECDSA, and BLS the real CPU verifier is implemented
-// in luxfi/crypto packages (precompile/mldsa for ML-DSA, etc.) —
+// in lux.network/crypto packages (precompile/mldsa for ML-DSA, etc.) —
 // the accel package layer doesn't yet wire those CPU oracles in
 // directly because the dispatch sites already do so (see
 // precompile/mldsa/contract.go's per-element CPU loop). Going
@@ -108,7 +108,7 @@ func hashCPU(hashType HashType, inputs [][]byte) ([][32]byte, error) {
 
 func aggregateSigsCPU(sigs [][]byte) ([]byte, error) {
 	// BLS signature aggregation lives in the dispatch site's CPU
-	// oracle (luxfi/crypto/bls); not duplicated here.
+	// oracle (lux.network/crypto/bls); not duplicated here.
 	return nil, fmt.Errorf("aggregateSigsCPU: %w", ErrCPUNotImplemented)
 }
 

@@ -4,7 +4,7 @@
 //go:build cgo && lux_hqc_native
 
 // CPU reference implementation for code-based crypto. Links directly
-// against the canonical luxgpu_hqc static library (built by luxfi/mlx,
+// against the canonical luxgpu_hqc static library (built by lux.network/mlx,
 // aka luxcpp/gpu). OPT-IN via `-tags=lux_hqc_native` — cgo alone says
 // a C compiler exists, not that luxgpu is installed, so the default
 // build (even with cgo) takes the stub: no static link, no luxgpu
@@ -15,7 +15,7 @@
 // oracle for every backend, including the GPU dispatch.
 //
 // The wire format and seed layout exposed by code.go matches the C
-// API exposed in luxfi/mlx/include/lux/gpu/hqc.h. Slot indexing and
+// API exposed in lux.network/mlx/include/lux/gpu/hqc.h. Slot indexing and
 // buffer sizes are validated at the Go boundary so the C entry points
 // can trust their inputs.
 //
@@ -37,7 +37,7 @@
 //   6. /opt/lux/{include,lib}               — Lux canonical prefix
 //   7. ${SRCDIR}/../../../mlx/{include,build} — in-tree dev fallback
 //      (works only when the consuming module is in a workspace next
-//      to luxfi/mlx; in the Go module cache this resolves to a path
+//      to lux.network/mlx; in the Go module cache this resolves to a path
 //      that doesn't exist and is silently skipped)
 //
 // To override discovery at build time without editing this file:

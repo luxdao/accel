@@ -7,7 +7,7 @@ package dex
 import (
 	"errors"
 
-	"github.com/luxfi/accel"
+	"lux.network/accel"
 )
 
 // Side represents order side (bid/ask).

@@ -7,7 +7,7 @@ package consensus
 import (
 	"errors"
 
-	"github.com/luxfi/accel"
+	"lux.network/accel"
 )
 
 var (
